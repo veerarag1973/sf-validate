@@ -1,0 +1,25 @@
+# Pre-commit hook definition for sf-validate.
+#
+# Add to your .pre-commit-config.yaml:
+#
+#   repos:
+#     - repo: https://github.com/veerarag1973/sf-validate
+#       rev: v0.1.0
+#       hooks:
+#         - id: sf-validate
+#           args: [--input, 'audit-*.jsonl']
+#           # Add more flags as needed:
+#           # args: [--input, 'audit-*.jsonl', --key-file, .signing-key, --format, github]
+
+- id: sf-validate
+  name: SPANFORGE RFC-0001 compliance gate
+  description: >
+    Validates JSONL audit-log files against the SPANFORGE RFC-0001 schema
+    and verifies HMAC chain integrity.  Configure the target glob and any
+    signing options via the hook's `args:` list.
+  entry: sf-validate
+  language: python
+  types: [file]
+  files: \.jsonl$
+  pass_filenames: false
+  args: []

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sf-validate"
+dynamic = ["version"]
+description = "Compliance gate for SPANFORGE RFC-0001 JSONL event streams: schema validation + HMAC chain verification."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "spanforge==2.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-cov",
+    "mypy>=1.10",
+]
+watch = [
+    "watchdog>=4",
+]
+
+[project.urls]
+Homepage = "https://github.com/veerarag1973/sf-validate"
+Repository = "https://github.com/veerarag1973/sf-validate"
+Issues = "https://github.com/veerarag1973/sf-validate/issues"
+Changelog = "https://github.com/veerarag1973/sf-validate/blob/main/CHANGELOG.md"
+
+[project.scripts]
+sf-validate = "sf_validate._cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "sf_validate._version.__version__"}
+
+[tool.setuptools.package-data]
+sf_validate = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src/sf_validate"]
