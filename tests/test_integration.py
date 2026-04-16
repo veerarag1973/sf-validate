@@ -21,7 +21,7 @@ from sf_validate._validator import ValidateOptions, validate_stream
 
 _KEY = "integration-test-key-a1b2c3"
 _KEY2 = "integration-test-key-v2-x9y8z7"
-_SOURCE = "sf-validate-integration@0.1.0"
+_SOURCE = "sf-validate-integration@1.0.0"
 
 
 # ---------------------------------------------------------------------------

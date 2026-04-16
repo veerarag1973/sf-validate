@@ -164,7 +164,7 @@ user: sf-validate --input 'logs/*.jsonl' --key-file .key
 ## Dependency tree
 
 ```
-sf-validate 0.1.0
+sf-validate 1.0.0
 ├── spanforge>=2.0.2        (required, vendored schema + crypto logic)
 └── watchdog>=4             (optional, install with sf-validate[watch])
 ```

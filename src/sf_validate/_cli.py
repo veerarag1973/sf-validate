@@ -653,13 +653,23 @@ def main(argv: list[str] | None = None) -> None:
         )
         sys.exit(2)
 
+    # Validate --max-errors
+    if args.max_errors is not None and args.max_errors < 1:
+        print("error: --max-errors must be >= 1", file=sys.stderr)
+        sys.exit(2)
+
     # Parse --key-map pairs
     key_map: dict[str, str] | None = None
     if args.key_map:
-        try:
-            key_map = dict(
-                pair.split(":", 1) for pair in args.key_map.split(",") if ":" in pair
+        pairs = args.key_map.split(",")
+        if not all(":" in p for p in pairs):
+            print(
+                "error: --key-map: each pair must contain a colon (EVENT_ID:SECRET)",
+                file=sys.stderr,
             )
+            sys.exit(2)
+        try:
+            key_map = dict(pair.split(":", 1) for pair in pairs)
         except ValueError as exc:
             print(f"error: --key-map parse error: {exc}", file=sys.stderr)
             sys.exit(2)

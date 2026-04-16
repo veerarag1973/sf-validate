@@ -48,7 +48,7 @@ Sample output:
 ```
 sf-validate  (spanforge schema 2.0 / RFC-0001-STRICT)
 Files        : 3
-Events       : 1 204
+Events       : 1204
 Schema errors: 0
 Chain check  : skipped (no signing key)
 Duration     : 14.2 ms
@@ -226,7 +226,7 @@ junit 'junit-report.xml'
 # .pre-commit-config.yaml
 repos:
   - repo: https://github.com/veerarag1973/sf-validate
-    rev: v0.1.0
+    rev: v1.0.0
     hooks:
       - id: sf-validate
         args: [--input, 'audit-*.jsonl', --format, github]

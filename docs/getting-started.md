@@ -49,7 +49,7 @@ pip install -e ".[dev]"
 
 ```bash
 sf-validate --version
-# sf-validate 0.1.0  (spanforge 2.0.2)
+# sf-validate 1.0.0  (spanforge 2.0.2)
 ```
 
 ---

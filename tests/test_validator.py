@@ -23,7 +23,7 @@ from sf_validate._validator import (
 )
 
 _KEY = "test-signing-key-01"
-_SOURCE = "sf-validate-tests@0.1.0"
+_SOURCE = "sf-validate-tests@1.0.0"
 
 
 # ---------------------------------------------------------------------------

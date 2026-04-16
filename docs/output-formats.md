@@ -89,7 +89,7 @@ sf-validate --input audit.jsonl --format json | jq .passed
 
 ```json
 {
-  "sf_validate_version": "0.1.0",
+  "sf_validate_version": "1.0.0",
   "schema_version": "2.0",
   "conformance_profile": "RFC-0001-STRICT",
   "files": ["audit.jsonl"],
@@ -114,7 +114,7 @@ sf-validate --input audit.jsonl --format json | jq .passed
 
 ```json
 {
-  "sf_validate_version": "0.1.0",
+  "sf_validate_version": "1.0.0",
   "schema_version": "2.0",
   "conformance_profile": "RFC-0001-STRICT",
   "files": ["audit.jsonl"],
@@ -298,7 +298,7 @@ sf-validate --input audit.jsonl --format sarif --output results.sarif
       "tool": {
         "driver": {
           "name": "sf-validate",
-          "version": "0.1.0",
+          "version": "1.0.0",
           "rules": [
             {
               "id": "SF0001",

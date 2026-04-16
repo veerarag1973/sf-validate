@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-04-16
+
+### Changed
+
+- Bumped to stable 1.0.0 release.
+- `--max-errors` now rejects values less than 1 with a clear error message.
+- `--key-map` now rejects malformed pairs missing a colon instead of silently ignoring them.
+
+### Fixed
+
+- README sample output corrected (`Events : 1204`).
+
 ## [0.1.0] - 2026-04-15
 
 ### Added
@@ -34,5 +46,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - PEP 561 `py.typed` marker for downstream type-checkers.
 - `load_config()` exported from the public package API.
 
-[Unreleased]: https://github.com/veerarag1973/sf-validate/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/veerarag1973/sf-validate/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/veerarag1973/sf-validate/compare/v0.1.0...v1.0.0
 [0.1.0]: https://github.com/veerarag1973/sf-validate/releases/tag/v0.1.0

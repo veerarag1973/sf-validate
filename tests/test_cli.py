@@ -12,7 +12,7 @@ from spanforge.types import EventType
 from sf_validate._cli import main
 
 _KEY = "test-signing-key-01"
-_SOURCE = "sf-validate-cli-tests@0.1.0"
+_SOURCE = "sf-validate-cli-tests@1.0.0"
 
 
 def _make_event() -> Event:

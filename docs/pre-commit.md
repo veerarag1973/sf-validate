@@ -18,7 +18,7 @@ pip install pre-commit
 ```yaml
 repos:
   - repo: https://github.com/veerarag1973/sf-validate
-    rev: v0.1.0
+    rev: v1.0.0
     hooks:
       - id: sf-validate
         args: ["--input", "audit-*.jsonl"]
@@ -53,7 +53,7 @@ You can pass additional args to change the defaults:
 ```yaml
 repos:
   - repo: https://github.com/veerarag1973/sf-validate
-    rev: v0.1.0
+    rev: v1.0.0
     hooks:
       - id: sf-validate
         args:

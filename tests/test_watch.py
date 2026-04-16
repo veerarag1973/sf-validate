@@ -21,7 +21,7 @@ from sf_validate._cli import (
 from sf_validate._validator import ValidateOptions
 
 _KEY = "test-key"
-_SOURCE = "sf-validate-watch-tests@0.1.0"
+_SOURCE = "sf-validate-watch-tests@1.0.0"
 
 
 def _make_valid_jsonl(n: int = 2) -> str:

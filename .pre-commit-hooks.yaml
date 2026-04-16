@@ -4,7 +4,7 @@
 #
 #   repos:
 #     - repo: https://github.com/veerarag1973/sf-validate
-#       rev: v0.1.0
+#       rev: v1.0.0
 #       hooks:
 #         - id: sf-validate
 #           args: [--input, 'audit-*.jsonl']
